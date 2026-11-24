@@ -15,3 +15,6 @@ application mobile flutter presentant mon cv, ma famille et mes contact.
 
 ### 4. contact
 ![contact](screenshots/contact.png) 
+### 5. Video
+https://github.com/user-attachments/assets/9437c180-edb0-4c8a-8b25-9a3d3a148582
+
